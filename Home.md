@@ -5,6 +5,6 @@
 ### This is owr wiki for the Nomo project
 
 Here you will find:
-* [How to download the game]() 
+* [How to download the game](https://github.com/EliaDassio/PCTO/wiki/Download) 
 * [How we are](https://github.com/EliaDassio/PCTO/wiki/How_We_Are) 
 * [What owr project is]() 
