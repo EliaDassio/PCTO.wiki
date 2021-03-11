@@ -1,2 +1,2 @@
-# How To Download The Game
+# HOW TO DOWNLOAD THE GAME 
 
