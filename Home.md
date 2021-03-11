@@ -10,5 +10,3 @@ Here you will find:
 * [What owr project is](https://github.com/EliaDassio/PCTO/wiki/The_Project) 
 
 Tank you to chose our game !
-
-![Nomo_smile](https://github.com/EliaDassio/PCTO/blob/main/assets_and_other_drawings/nomo_smile.png)
