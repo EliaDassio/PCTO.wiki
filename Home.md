@@ -6,5 +6,5 @@
 
 Here you will find:
 * [How to download the game]() 
-* [How we are]() 
+* [How we are](https://github.com/EliaDassio/PCTO/wiki/How_We_Are) 
 * [what owr project is]() 
