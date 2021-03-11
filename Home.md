@@ -6,5 +6,5 @@
 
 Here you will find:
 * [How to download the game](https://github.com/EliaDassio/PCTO/wiki/Download) 
-* [How we are](https://github.com/EliaDassio/PCTO/wiki/How_We_Are) 
+* [Who we are](https://github.com/EliaDassio/PCTO/wiki/How_We_Are) 
 * [What owr project is](https://github.com/EliaDassio/PCTO/wiki/The_Project) 
