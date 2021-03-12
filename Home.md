@@ -1,4 +1,4 @@
-# GEARS
+# TEAM GEARS
 
 ![Owr Logo](https://github.com/EliaDassio/PCTO/blob/main/assets_and_other_drawings/logo133x100.png)
 
