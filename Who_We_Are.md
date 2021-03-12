@@ -49,7 +49,16 @@ she was in charge of the artistic part of the game she drew and designed every s
 
 ![Luna](https://github.com/EliaDassio/PCTO/blob/main/assets_and_other_drawings/screenshot_and_wiki/profilephoto_Luna.png)
 
-    The leader of the GEAR team, they have experience with music and code! They can easily adapt to tasks even if they don't involve their known skills and they play many games of different kinds, so it's easy to see why they were chosen as the leader
+    The leader of the GEAR team, they have experience with music
+
+    and code! They can easily adapt to tasks even if they don't
+
+    involve their known skills and they play many games o
+
+    different kinds, so it's easy to see why they were chosen as
+
+    the leader
+
 
 
 
