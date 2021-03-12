@@ -35,7 +35,7 @@ Owr Graphic and Sound artist:
 
     Alessandra Cavicchia also called Ale:
 
-![Ale](https://github.com/EliaDassio/PCTO/blob/main/assets_and_other_drawings/screenshot_and_wiki/profilephoto_Ale.png)
+![Ale](https://github.com/EliaDassio/PCTO/blob/main/assets_and_other_drawings/screenshot_and_wiki/profilephoto2_Ale.png)
 
     a smart and funny girl, she loves drawing and playing video
 
