@@ -30,7 +30,7 @@ __Nomo, the main character__:
 
 Contrary to our concern, it was easy to come up with a new and fun character. After the first sketch, we knew he was the one. Nomo is made by round shapes like the hair, headphones and microphone. Usually round shapes give off a "friendly look" towards the players, and the short size of Nomo adds to that as well. Although he is friendly-shaped, Nomo has a fully confident expression all the time, making him look like he knows what he's doing, or well, trusting what the player is doing!
 
-![Nomo_animations](https://github.com/EliaDassio/PCTO/blob/main/assets_and_other_drawings/screenshot_and_wiki/nomo_idle.gif)
+![Nomo_animations](https://github.com/EliaDassio/PCTO/blob/main/assets_and_other_drawings/screenshot_and_wiki/allposes.gif)
 
 His movements and poses go here and there because he is an energetic teen who just loves singing his heart out, especially when it comes to helping people (which is the purpose of the game itself for the project assigned to us). A little fun fact to know how we chose his name: we all agreed that he kind of looked like a moon-person by his looks, and if you switch up the letters of the word "MOON" you can get "NOMO". But that's not all, because Nomo also stands for "Not On My Own".
 
@@ -61,6 +61,7 @@ principally most of the problems were caused from the animations but hopefully a
 __The music:__
 
 Certainly one of the most important points of a rhythm game is the music; originally the idea was to try to make the music all by ourself but 2 weeks weren't enough for us to write 3 entire songs from scratch, so in the end we gave up and used and adapted 3 songs without the *copyright* on them; and because of this we had to place all the notes on the game until the very last moment possible.
+The original creator of the traks is [AdhesiveWombat](https://soundcloud.com/adhesivewombat)
 
 ---
 
