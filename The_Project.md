@@ -52,7 +52,7 @@ __The difficulties:__
 
 One of the most time consuming thing other that learning the coding language was solving all sorts of bugs that the program continued to present to us.
 
-![coding_screenshot]()
+![coding_screenshot](https://github.com/EliaDassio/PCTO/blob/main/assets_and_other_drawings/screenshot_and_wiki/code.png)
 
 Some of them were really challenging and hard to figure out but at the and we successfully got read of them.
 
