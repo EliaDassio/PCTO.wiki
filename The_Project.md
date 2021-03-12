@@ -61,7 +61,7 @@ principally most of the problems were caused from the animations but hopefully a
 __The music:__
 
 Certainly one of the most important points of a rhythm game is the music; originally the idea was to try to make the music all by ourself but 2 weeks weren't enough for us to write 3 entire songs from scratch, so in the end we gave up and used and adapted 3 songs without the *copyright* on them; and because of this we had to place all the notes on the game until the very last moment possible.
-The original creator of the traks is [AdhesiveWombat](https://soundcloud.com/adhesivewombat)
+The original creator of the traks is [AdhesiveWombat](https://soundcloud.com/adhesivewombat "soundcloud")
 
 ---
 
